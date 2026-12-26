@@ -45,7 +45,13 @@ h2 { font-size: clamp(1.45rem, 2.5vw, 2.1rem); }
 .top a { font-size: .9rem; text-decoration: none; }
 .top a[aria-current=page], .top a:hover { text-decoration: underline; }
 .top .brand { font-size: 1.12rem; font-weight: 750; gap: .6rem; }
-.mark { width: 1.15rem; height: .9rem; display: inline-block; border-block: .16rem solid var(--action); clip-path: polygon(0 0,100% 0,100% 40%,68% 40%,68% 65%,40% 65%,40% 100%,0 100%); }
+.mark {
+  width: 1.12rem;
+  height: .91rem;
+  display: inline-block;
+  background: linear-gradient(to bottom, var(--action) 0 22%, transparent 22% 39%, var(--action) 39% 61%, transparent 61% 78%, var(--action) 78%);
+  clip-path: polygon(0 0,100% 0,85% 22%,78% 22%,78% 39%,78% 45%,63% 62%,56% 62%,56% 78%,56% 84%,40% 100%,0 100%);
+}
 .language { justify-self: end; }
 .hero { padding-block: clamp(2.2rem, 7vw, 5.3rem) 2.3rem; display: grid; align-items: center; gap: 1.65rem; }
 .product { color: var(--action); font-weight: 700; margin-bottom: .55rem; }
@@ -96,3 +102,73 @@ footer { margin-top: 2.8rem; border-top: 1px solid var(--edge); color: var(--mut
   .hero { grid-template-columns: minmax(0,.9fr) minmax(0,1.3fr); gap: clamp(1.45rem,4vw,3.8rem); }
 }
 @media (prefers-reduced-motion: reduce) { .primary:active { translate: none; } }
+
+.hero-refined {
+  padding-block: clamp(2rem, 5.5vw, 5rem) clamp(2rem, 5vw, 4rem);
+  gap: clamp(1.6rem, 4vw, 3.4rem);
+}
+
+.hero-refined h1 {
+  font-size: clamp(2.38rem, 5.2vw, 4.6rem);
+  line-height: 1.04;
+}
+
+.hero-refined .lede { max-width: 36ch; }
+
+.workbench { min-width: 0; margin: 0; }
+
+.workbench-stage {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid #527166;
+  border-radius: 11px;
+  background: #152925;
+  overflow: hidden;
+}
+
+.workbench-material { display: block; width: 100%; height: auto; }
+
+.workbench-native {
+  position: relative;
+  display: block;
+  width: 87%;
+  height: auto;
+  margin: -7.5% auto 5.5%;
+  border: 1px solid #6d8b7c;
+  border-radius: 5px;
+  background: #152622;
+  box-shadow: 0 14px 23px #07120fcc;
+}
+
+.workbench figcaption,
+.workflow-example figcaption {
+  margin-top: .52rem;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.workflow-refined {
+  border-block-start: 1px solid var(--edge);
+  padding-block: clamp(1.6rem, 4vw, 3rem) clamp(1.9rem, 5vw, 3.6rem);
+}
+
+.workflow-example {
+  display: grid;
+  min-width: 0;
+  align-items: center;
+  gap: 1rem;
+  margin-top: clamp(1.35rem, 3.8vw, 2.8rem);
+}
+
+.workflow-copy h3 { margin: 0; font-size: clamp(1.25rem, 2.3vw, 1.75rem); line-height: 1.2; }
+.workflow-copy p { max-width: 44ch; margin-block: .6rem .35rem; color: var(--muted); }
+.workflow-copy a { display: inline-flex; align-items: center; min-height: 44px; color: var(--action); font-weight: 680; }
+.workflow-example figure { min-width: 0; margin: 0; }
+.workflow-example img { width: 100%; height: auto; display: block; border: 1px solid #527166; border-radius: 7px; }
+
+@media (min-width: 48rem) {
+  .workflow-example { grid-template-columns: minmax(0, .76fr) minmax(0, 1.24fr); gap: clamp(1.8rem, 6vw, 5rem); }
+  .workflow-example:nth-of-type(even) { grid-template-columns: minmax(0, 1.24fr) minmax(0, .76fr); }
+  .workflow-example:nth-of-type(even) figure { grid-row: 1; grid-column: 1; }
+  .workflow-example:nth-of-type(even) .workflow-copy { grid-row: 1; grid-column: 2; }
+}

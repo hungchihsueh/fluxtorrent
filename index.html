@@ -4,7 +4,34 @@
 <meta property="og:title" content="FluxTorrent · 首頁"><meta property="og:description" content="在 macOS 掌握 BitTorrent 佇列、檔案選取與頻寬。查看已有實測的操作與目前發行狀態。"><meta property="og:url" content="https://hungchihsueh.github.io/fluxtorrent/"><meta property="og:type" content="website"><meta property="og:image" content="https://hungchihsueh.github.io/fluxtorrent/assets/paused-queue.webp"><meta property="og:image:alt" content="FluxTorrent 原生視窗的局部截圖，顯示一筆暫停中的合成檔案"><meta property="og:locale" content="zh_TW">
 <link rel="icon" href="assets/icon.png" type="image/png"><link rel="stylesheet" href="assets/site.css"></head>
 <body><a class="skip" href="#main">跳到主要內容</a><header class="mast"><div class="frame top"><a href="./" class="brand"><span class="mark" aria-hidden="true"></span>FluxTorrent</a><nav aria-label="主要導覽"><a href="features/">功能</a><a href="start/">快速開始</a><a href="search/">文件搜尋</a></nav><div class="language"><a href="en/" lang="en" hreflang="en">English</a></div></div></header>
-<main id="main" class="frame" tabindex="-1"><section class="hero"><div class="hero-text"><p class="product">macOS 桌面 BitTorrent 客戶端</p><h1>傳輸進度，<br>一眼掌握。</h1><p class="lede">加入 torrent 或磁力連結，選檔、排隊和限速。需要時隨時暫停，保留已下載的資料。</p><div class="hero-actions"><a href="start/" class="primary">快速開始</a><a href="release/">檢視發行狀態</a></div><p class="pending"><span></span>下載尚未開放</p></div><figure class="capture"><img src="assets/paused-queue.webp" width="1100" height="460" alt="FluxTorrent 原生視窗的局部截圖，顯示一筆暫停中的合成檔案" fetchpriority="high"><figcaption>實機驗收截圖，唯一一筆暫停任務使用合成資料。</figcaption></figure></section>
+<main id="main" class="frame" tabindex="-1"><section class="hero hero-refined">
+  <div class="hero-text">
+    <h1>傳輸有序，<br>進度清楚。</h1>
+    <p class="lede">FluxTorrent 是 macOS 的 BitTorrent 客戶端。在一處管理佇列、選取檔案、調整頻寬。</p>
+    <div class="hero-actions"><a href="start/" class="primary">快速開始</a><a href="release/">檢視發行狀態</a></div>
+    <p class="pending"><span aria-hidden="true"></span>下載尚未開放</p>
+  </div>
+  <figure class="workbench">
+    <div class="workbench-stage">
+      <img class="workbench-material" src="assets/signal-bed.svg" alt="" width="840" height="420">
+      <img class="workbench-native" src="assets/paused-queue.webp" alt="FluxTorrent 原生工作區的局部畫面，顯示一筆暫停中的合成傳輸" width="1100" height="460" fetchpriority="high">
+    </div>
+    <figcaption>原生 App 實測畫面，使用合成檔案。</figcaption>
+  </figure>
+</section>
+<section class="workflow-refined" aria-labelledby="workflow-title">
+  <h2 id="workflow-title">管理每一筆傳輸</h2>
+
+  <div class="workflow-example">
+    <div class="workflow-copy"><h3>選擇要下載的檔案</h3><p>加入多檔 torrent 後，在檔案檢查器勾選需要的項目。佇列會顯示傳輸狀態和進度。</p><a href="start/#review">查看選檔步驟</a></div>
+    <figure><img src="assets/file-layers.svg" alt="" width="840" height="420" loading="lazy" decoding="async"><figcaption>概念示意</figcaption></figure>
+  </div>
+
+  <div class="workflow-example">
+    <div class="workflow-copy"><h3>把頻寬留給手邊工作</h3><p>從工作區開啟限速，按需要調整下載與上傳上限。暫停任務後，可以稍後繼續。</p><a href="workflows/#limits">查看佇列與限速</a></div>
+    <figure><img src="assets/transfer-lanes.svg" alt="" width="840" height="420" loading="lazy" decoding="async"><figcaption>概念示意</figcaption></figure>
+  </div>
+</section>
 <section class="directory"><h2>操作文件</h2><ul>
 <li id="features"><a href="features/">功能總覽</a><p>查看已驗證的傳輸功能。</p></li>
 <li id="guide"><a href="start/">快速開始</a><p>加入第一筆傳輸。</p></li>
