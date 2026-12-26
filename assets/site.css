@@ -60,10 +60,7 @@ h2 { font-size: clamp(1.45rem, 2.5vw, 2.1rem); }
 .capture { margin: 0; border: 1px solid var(--edge); background: var(--console); color: var(--console-ink); border-radius: .9rem; overflow: hidden; }
 .capture img { display: block; width: 100%; height: auto; }
 .capture figcaption { font-size: .82rem; padding: .55rem .8rem; }
-.overview { border-top: 1px solid var(--edge); padding-block: 1.65rem; display: grid; gap: 1rem; }
-.overview p, .directory p, article p, .search p { color: var(--muted); margin-top: .35rem; }
-.overview ol { margin: 0; padding-inline-start: 1.55rem; display: grid; gap: .9rem; }
-.overview li::marker { color: var(--action); font-weight: 700; }
+.directory p, article p, .search p { color: var(--muted); margin-top: .35rem; }
 .directory { border-block-start: 1px solid var(--edge); padding-top: 1.65rem; }
 .directory ul, .search ul { list-style: none; margin: 1rem 0 0; padding: 0; }
 .directory li, .search li { border-top: 1px solid var(--edge); padding: .75rem 0; }
@@ -91,8 +88,6 @@ footer { margin-top: 2.8rem; border-top: 1px solid var(--edge); color: var(--mut
 @media (min-width: 45rem) {
   .top { grid-template-columns: 1fr auto auto; gap: 0 2.25rem; min-height: 64px; }
   .top nav { grid-row: auto; grid-column: auto; }
-  .overview { grid-template-columns: .85fr 1.15fr; }
-  .overview ol { grid-template-columns: repeat(3,1fr); }
   .directory ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 2.1rem; }
   .doc-layout { grid-template-columns: minmax(10rem,13rem) minmax(0,1fr); }
   .contents { order: 0; position: sticky; top: 1rem; margin-top: 2rem; }
